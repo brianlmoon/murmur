@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "420577fae48eef7d68eb6047c23ca478",
+    "content-hash": "8ce9c176f79f995392853d8219c453a7",
     "packages": [
         {
             "name": "aws/aws-crt-php",
@@ -1307,16 +1307,16 @@
         },
         {
             "name": "moonspot/value-objects",
-            "version": "v2.4.0",
+            "version": "v2.4.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/brianlmoon/value-objects.git",
-                "reference": "5775b144ddcfdb7ac1b86199b6e89fc9e131dbcd"
+                "reference": "f86fb481a254693e64054eaae90cf6afe41c4c68"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/brianlmoon/value-objects/zipball/5775b144ddcfdb7ac1b86199b6e89fc9e131dbcd",
-                "reference": "5775b144ddcfdb7ac1b86199b6e89fc9e131dbcd",
+                "url": "https://api.github.com/repos/brianlmoon/value-objects/zipball/f86fb481a254693e64054eaae90cf6afe41c4c68",
+                "reference": "f86fb481a254693e64054eaae90cf6afe41c4c68",
                 "shasum": ""
             },
             "require": {
@@ -1347,9 +1347,9 @@
             "description": "Base classes for creating value objects which are easy to work with in JSON apis",
             "support": {
                 "issues": "https://github.com/brianlmoon/value-objects/issues",
-                "source": "https://github.com/brianlmoon/value-objects/tree/v2.4.0"
+                "source": "https://github.com/brianlmoon/value-objects/tree/v2.4.1"
             },
-            "time": "2026-08-13T16:07:53+00:00"
+            "time": "2026-09-02T16:56:53+00:00"
         },
         {
             "name": "mtdowling/jmespath.php",
@@ -2648,16 +2648,16 @@
         },
         {
             "name": "symfony/yaml",
-            "version": "v8.1.5",
+            "version": "v8.1.13",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/yaml.git",
-                "reference": "b3fc9e8888eeb9daddc33bfbd15d282a61f543cd"
+                "reference": "644371830ee15c591d6ee184738723cc58ca3de6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/yaml/zipball/b3fc9e8888eeb9daddc33bfbd15d282a61f543cd",
-                "reference": "b3fc9e8888eeb9daddc33bfbd15d282a61f543cd",
+                "url": "https://api.github.com/repos/symfony/yaml/zipball/644371830ee15c591d6ee184738723cc58ca3de6",
+                "reference": "644371830ee15c591d6ee184738723cc58ca3de6",
                 "shasum": ""
             },
             "require": {
@@ -2700,7 +2700,7 @@
             "description": "Loads and dumps YAML files",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/yaml/tree/v8.1.5"
+                "source": "https://github.com/symfony/yaml/tree/v8.1.13"
             },
             "funding": [
                 {
@@ -2720,7 +2720,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-08-21T12:16:08+00:00"
+            "time": "2026-11-27T13:27:33+00:00"
         },
         {
             "name": "twig/twig",
@@ -4466,5 +4466,5 @@
         "php": ">=8.1"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.6.0"
+    "plugin-api-version": "2.9.0"
 }
